@@ -12,7 +12,7 @@
             </div>
             <div class="field">
               <label for="f-phone">Telefon / WhatsApp</label>
-              <input id="f-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+90 5xx xxx xx xx" pattern="[0-9+()\s-]{10,}">
+              <input id="f-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+90 5xx xxx xx xx" pattern="(?=(?:\D*[0-9]){10})[0-9+\(\)\s\-]+">
               <p class="field__error" id="f-phone-err" hidden>Size ulaşabileceğimiz bir numara yazın (en az 10 rakam).</p>
             </div>
             <div class="field">

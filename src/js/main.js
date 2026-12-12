@@ -416,7 +416,7 @@ function initBriefForms() {
         fair: (data.fair || '').trim() || 'Belirtilmedi', area: (data.area || '').trim(), type: data.type,
         notes: (data.notes || '').trim(), website_trap: data.website_trap || ''
       };
-      const waText = `Merhaba, projenicdesign.com üzerinden yazıyorum.\nFirma: ${lead.company}\nYetkili: ${lead.name}\nFuar/proje: ${lead.fair}\nAlan: ${lead.area || '-'} m²\nHizmet: ${lead.type}`;
+      const waText = `Merhaba, projenicdesign.com üzerinden yazıyorum.\nFirma: ${lead.company}\nYetkili: ${lead.name}\nTelefon: ${lead.phone}\nE-posta: ${lead.email}\nFuar/proje: ${lead.fair}\nAlan: ${lead.area || '-'} m²\nHizmet: ${lead.type}\nNotlar: ${lead.notes || '-'}`;
       const waUrl = `https://wa.me/905512047851?text=${encodeURIComponent(waText)}`;
 
       submit.disabled = true;
